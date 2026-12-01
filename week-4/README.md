@@ -26,7 +26,7 @@ Minu roll grupitöös oli **A: müügi koondandmed** (sales + products): kuu- ja
 - **Parim kuu oli detsember** (550 tellimust, 170 623 €, +54,3% novembrist), nõrgim jaanuar (85 619 €).
 - **Suurim langus oli septembris** (−24,6%) – pärast suvehooaega, mil käive püsis ~145 000 € kuus.
 - **Jalanõud ja meesterõivad toovad kokku 52% käibest**; lasteriided on väikseim kategooria (305 844 €).
-- **Andmelõks:** kaardi päring (`sale_date >= '2024-01-01'`) annab 21 rida, sh 7 vigast tulevikukuud (2025-12…2026-06). Lisasin ülempiiri `< '2025-01-01'`, et saada 2024. aasta 12 kuud.
+- **Tähelepanek:** kaardi päring (`sale_date >= '2024-01-01'`) annab 21 rida, sh 7 vigast tulevikukuud (2025-12…2026-06). Lisasin ülempiiri `< '2025-01-01'`, et saada 2024. aasta 12 kuud.
 
 ## Tulemused
 
