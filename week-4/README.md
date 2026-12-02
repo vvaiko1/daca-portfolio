@@ -71,6 +71,7 @@ Juhatusele tasub rõhutada tugevat hooajalisust: planeerida laovarud ja turundus
 
 ## Meeskonna töö
 
+- [Meeskonna ühine slaid](https://docs.google.com/presentation/d/1aJBgmlg3Ey1DF9zxJUz5Y43_s9pUyKRKmkarUm_Xr18/edit)
 - [Meeskonna nädala 4 README](https://github.com/vvaiko1/UrbanStyle-ladu/tree/main/week-4)
 
 ## AI kasutamine
