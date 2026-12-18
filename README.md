@@ -32,8 +32,8 @@ PostgreSQL (Supabase) · SQL · [Power BI / Python, pandas, Plotly] · GitHub ·
 | 2 | [UrbanStyle andmete puhastamine (customers)](week-2/) | GROUP BY + HAVING, IS NULL, COALESCE, TRIM, INITCAP, UPDATE test koopial |
 | 3 | [UrbanStyle tabelite ühendamine (products, inventory)](week-3/) | INNER JOIN, LEFT JOIN + IS NULL, 3 tabeli JOIN |
 | 4 | [UrbanStyle müügi koondandmed (sales, products)](week-4/) | GROUP BY, HAVING, CTE, LAG() window function |
-| 5 | *tulekul* | Visualiseerimise disain |
-| 6 | *tulekul* | Dashboard |
+| 5 | [UrbanStyle turundusdashboard (Power BI)](week-5/) | Power BI Desktop, Supabase ühendus, tulp- ja joondiagramm, DAX DISTINCTCOUNTNOBLANK |
+| 6 | [Pärnu kaupluse dashboard + andmelugu (Power BI)](week-6/) | Juhtide kokkuvõte, annotatsioonid, viitejoon, DAX FORMAT(), andmelugu |
 | 7 | *tulekul* | Python ja pandas |
 | 8 | *tulekul* | Python ja API-d |
 | 9 | *tulekul* | Karjääriks valmistumine |
